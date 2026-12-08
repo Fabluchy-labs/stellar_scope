@@ -1,5 +1,6 @@
 
 import Link from "next/link";
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import dataset from "@/data/projects.json";
 
@@ -12,6 +13,24 @@ function externalUrl(value: string | null | undefined) {
 
 function formatNumber(value: number) {
   return new Intl.NumberFormat("en-US").format(value);
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const project = dataset.projects.find((item) => item.slug === slug);
+
+  if (!project) {
+    return { title: "Project not found" };
+  }
+
+  return {
+    title: project.title,
+    description: project.description || `Explore the ${project.title} project in the Stellar ecosystem.`,
+  };
 }
 
 export function generateStaticParams() {
