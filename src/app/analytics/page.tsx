@@ -1,6 +1,13 @@
 
 import Link from "next/link";
+import type { Metadata } from "next";
 import dataset from "@/data/projects.json";
+
+export const metadata: Metadata = {
+  title: "Ecosystem Analytics",
+  description:
+    "Explore snapshot-based insights into Stellar ecosystem projects, funding records, categories and geographic coverage.",
+};
 
 const projects = dataset.projects;
 
