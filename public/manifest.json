@@ -1,0 +1,19 @@
+{
+  "name": "StellarScope",
+  "short_name": "StellarScope",
+  "description": "Explore and discover projects in the Stellar ecosystem.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080d19",
+  "theme_color": "#080d19",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
