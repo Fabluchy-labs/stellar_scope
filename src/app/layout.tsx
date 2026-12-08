@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -12,6 +12,12 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+export const viewport: Viewport = {
+  themeColor: "#080d19",
+  width: "device-width",
+  initialScale: 1,
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://stellar-scope-ashy.vercel.app"),
   title: {
@@ -20,6 +26,9 @@ export const metadata: Metadata = {
   },
   description:
     "Explore Stellar ecosystem projects through a searchable directory, project profiles and snapshot-based ecosystem analytics.",
+  icons: {
+    icon: "/icon.svg",
+  },
   openGraph: {
     title: "StellarScope | Stellar Ecosystem Explorer",
     description:
