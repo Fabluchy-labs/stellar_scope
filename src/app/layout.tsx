@@ -26,6 +26,12 @@ export const metadata: Metadata = {
   },
   description:
     "Explore Stellar ecosystem projects through a searchable directory, project profiles and snapshot-based ecosystem analytics.",
+  manifest: "/manifest.json",
+appleWebApp: {
+  capable: true,
+  statusBarStyle: "black-translucent",
+  title: "StellarScope",
+},
   icons: {
     icon: "/icon.svg",
   },
