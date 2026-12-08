@@ -2,142 +2,82 @@
 
 ### Explore. Analyse. Understand the Stellar Ecosystem.
 
-StellarScope is an open-source Stellar ecosystem intelligence platform designed to help developers, researchers and enthusiasts discover projects, explore ecosystem activity and understand developments across the Stellar network.
+StellarScope is an open-source discovery and analytics platform for exploring projects in the Stellar ecosystem. It brings structured ecosystem records into one searchable directory, with individual project profiles and snapshot-based analytics.
 
-Our mission is to make information about the Stellar ecosystem more accessible through project discovery, data analytics and blockchain network insights.
+**Live application:** https://stellar-scope-ashy.vercel.app/  
+**Analytics:** https://stellar-scope-ashy.vercel.app/analytics
 
-## Project Vision
+## What is available
 
-StellarScope aims to become a central platform for exploring and understanding the Stellar ecosystem through structured project information, interactive visualisations and blockchain network data.
+- **Project explorer** — search the catalogue and browse by category or recorded Stellar Community Fund (SCF) status.
+- **Project profiles** — view project descriptions, categories, locations and available external resources.
+- **Ecosystem analytics** — explore category distribution, recorded funding information, geographic coverage and metadata completeness.
+- **Source attribution** — identify the upstream dataset and its licence.
 
-## Current Features
+The current catalogue contains **841 project records** in a snapshot dated **4 December 2026**. These are source records, not a live feed of Stellar network activity.
 
-- **Project Explorer:** Search and discover projects across the Stellar ecosystem.
-- **Project Profiles:** Explore individual project descriptions, categories, locations and development resources.
-- **Category Filtering:** Browse projects across ecosystem categories.
-- **Funding Information:** Identify projects with recorded Stellar Community Fund awards.
-- **External Resources:** Access project websites and GitHub repositories.
-- **Project Statistics:** Explore ecosystem counts and available project metadata.
+## Data source and limitations
 
-## Planned Features
+The initial catalogue is derived from the [Stellar Ecosystem Database](https://github.com/lumenloop/stellar-ecosystem-db).
 
-- **Ecosystem Analytics:** Visualise project distribution, funding patterns and ecosystem statistics.
-- **Network Monitor:** Explore live information from the Stellar network.
-- **Developer Discovery:** Help developers identify projects and potential contribution opportunities.
-- **Advanced Insights:** Explore ecosystem trends through interactive data visualisations.
+- **Upstream data licence:** Creative Commons Attribution 4.0 International (CC BY 4.0).
+- **Snapshot date:** 4 December 2026.
+- **Snapshot size:** 841 project records.
 
-## Technology Stack
+Project metadata may be incomplete, outdated or changed since the snapshot was produced. StellarScope does not independently verify every project claim. Counts and analytics describe the imported dataset and should not be interpreted as real-time blockchain metrics, current project activity or unique entities unless explicitly stated.
 
-- Next.js
+The upstream dataset retains its original licence and attribution requirements. The MIT licence for StellarScope's original source code does not replace or override the dataset licence.
+
+## Technology
+
+- Next.js and React
 - TypeScript
-- React
 - Tailwind CSS
 - Node.js
-- YAML for source dataset processing
-- Stellar SDK (planned)
-- Recharts (planned)
+- YAML-based source data processing
 
-Technology choices may evolve as development progresses.
+## Run locally
 
-## Data Sources and Attribution
-
-The initial project directory uses publicly available ecosystem information from:
-
-[Stellar Ecosystem Database](https://github.com/lumenloop/stellar-ecosystem-db)
-
-The imported dataset contains 841 project records in the current data snapshot.
-
-**Data licence:** The upstream dataset is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
-
-StellarScope is an independent project. The upstream dataset retains its original licence and attribution requirements. The MIT licence covering StellarScope's original source code does not replace or override the dataset licence.
-
-Project information may change and should be verified against original project sources.
-
-## Getting Started
-
-### Prerequisites
+### Requirements
 
 - Node.js
 - npm
 - Git
 
-### Installation
-
-Clone the repository:
-
 ```bash
 git clone https://github.com/Fabluchy-labs/stellar_scope.git
-```
-
-Navigate into the project:
-
-```bash
 cd stellar_scope
-```
-
-Install dependencies:
-
-```bash
 npm install
-```
-
-Start the development server:
-
-```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to explore StellarScope.
+Open http://localhost:3000.
 
-### Production Build
+To create a production build:
 
 ```bash
 npm run build
 ```
 
-## Project Structure
+## Roadmap
 
-```text
-stellar_scope/
-├── public/
-├── scripts/
-├── src/
-│   ├── app/
-│   │   ├── projects/
-│   │   │   └── [slug]/
-│   │   │       └── page.tsx
-│   │   └── page.tsx
-│   └── data/
-│       └── projects.json
-├── LICENSE
-├── README.md
-└── package.json
-```
+Development priorities and contributor opportunities are tracked in [GitHub Issues](https://github.com/Fabluchy-labs/stellar_scope/issues). Current areas of work include:
 
-## Project Status
-
-🚧 Under active development.
-
-The initial development phase focuses on project discovery, individual project profiles, ecosystem analytics and Stellar network integration.
+- Automated upstream dataset refreshes.
+- Schema validation and importer tests.
+- Dataset snapshot comparisons.
+- More flexible project discovery and filtering.
+- Clearer project-level data provenance.
+- Expanded analytics with transparent metric definitions.
 
 ## Contributing
 
-Contributions are welcome!
-
-Developers interested in improving StellarScope can contribute through issues and pull requests.
-
-Contribution guidelines will be published as the project develops.
+Contributions are welcome. Please review the open [issues](https://github.com/Fabluchy-labs/stellar_scope/issues) before starting substantial work, and discuss larger changes in an issue first. Submit changes through a pull request with a clear description and relevant tests.
 
 ## Maintainer
 
-**Fabluchy-labs**
-
-Founder and Lead Maintainer: Fab the Analyst.
+**Fabluchy-labs** — Founder and Lead Maintainer: Fab the Analyst.
 
 ## Licence
 
-The original StellarScope source code is released under the MIT Licence.
-
-See the [LICENSE](LICENSE) file for details.
-
-External datasets and third-party resources retain their respective licences.
+StellarScope's original source code is released under the MIT Licence. See [LICENSE](LICENSE). External datasets and third-party resources remain subject to their respective licences.
